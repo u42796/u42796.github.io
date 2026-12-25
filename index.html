@@ -37,6 +37,11 @@
         a:focus-visible { outline: 3px solid #111827; outline-offset: 2px; }
         td a { display: inline-block; min-height: 24px; }
         code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.95em; }
+        @media (max-width: 240px) {                   /* strong page zoom: 200 % on a 360 px wide phone */
+            body { padding: 4px; }
+            main { padding: 20px 8px; }
+            th, td { padding-left: 4px; padding-right: 4px; overflow-wrap: anywhere; }
+        }
     </style>
 </head>
 <body>

@@ -36,6 +36,7 @@
         /* --- Language Switcher (touch targets ≥ 44 × 44 CSS px) --- */
         .lang-switch {
             display: flex;
+            flex-wrap: wrap;              /* second row at strong zoom instead of cut-off buttons */
             justify-content: flex-end;
             gap: 4px;
             margin-bottom: 10px;
@@ -84,6 +85,7 @@
             width: 100%; min-height: 48px; padding: 14px; border-radius: 10px;
             text-decoration: none; color: #ffffff; font-weight: 600; font-size: 1rem;
             box-sizing: border-box; transition: background-color 0.2s;
+            overflow-wrap: anywhere;      /* a long label breaks instead of leaving the button */
         }
         .btn:focus-visible { outline: 3px solid #111827; outline-offset: 2px; }
 
@@ -107,6 +109,14 @@
         .note { font-size: 1rem; line-height: 1.5; color: #1f2937; margin: 4px 0 0; }  /* 14.68:1 */
         .hint { font-size: 1rem; line-height: 1.5; color: #1f2937; margin: 12px 0 0; }  /* 14.68:1 */
         nav + .hint { margin-top: 24px; }
+
+        /* --- Strong page zoom: 200 % on a 360 px wide phone leaves 180 CSS px --- */
+        @media (max-width: 240px) {
+            body { padding-left: 4px; padding-right: 4px; }
+            main { padding-left: 12px; padding-right: 12px; }
+            .btn { padding-left: 6px; padding-right: 6px; }
+            .icon { margin-right: 6px; }
+        }
     </style>
 </head>
 <body>
