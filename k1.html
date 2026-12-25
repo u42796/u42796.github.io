@@ -1,10 +1,4 @@
-<!--
-  FILE:         k1.html
-  PURPOSE:      Deployed landing page for asset K1 (key ring)
-  SPEC:         See README.md, Section 5 (Landing Page Specification)
-  GENERATED:    By build_pages.py from landing_page_template.html v1.4.1.
-                Do not edit by hand: change the template and regenerate.
--->
+<!-- Generated file. Do not edit by hand. -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'none'; base-uri 'none'; form-action 'none'">
     <meta name="referrer" content="no-referrer">
+    <meta name="robots" content="noindex">
     <title>Item found</title>
     <style>
         /* --- Base Layout --- */
@@ -21,7 +16,7 @@
             color: #1f2937;
             text-align: center;
             margin: 0;
-            padding: 12px 20px 20px;   /* compact top: buttons within 360 x 560 (README §5.1) */
+            padding: 12px 20px 20px;   /* compact top: buttons within 360 x 560 */
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -65,7 +60,7 @@
         /* --- Typography --- */
         .fund-id { font-size: 0.85rem; color: #4b5563; text-transform: uppercase; font-weight: 600; margin-bottom: 5px; }
         h1 { margin-top: 0; font-size: 1.5rem; color: #111827; }
-        p { line-height: 1.5; color: #1f2937; margin: 12px 0 20px; }  /* running text 14.68:1 (README §5.4) */
+        p { line-height: 1.5; color: #1f2937; margin: 12px 0 20px; }  /* running text 14.68:1 */
 
         .reward-badge {
             background-color: #fef2f2;
@@ -93,7 +88,7 @@
         .btn:focus-visible { outline: 3px solid #111827; outline-offset: 2px; }
 
         /* State colours are darker than the base colour (no opacity), so that the
-           contrast of the white text stays >= 4.5:1 in every state (README §5.4). */
+           contrast of the white text stays >= 4.5:1 in every state. */
         .btn-whatsapp        { background-color: #15803d; }  /* 5.02:1 */
         .btn-whatsapp:hover  { background-color: #166534; }  /* 7.13:1 */
         .btn-whatsapp:active { background-color: #14532d; }  /* 9.11:1 */
@@ -103,11 +98,11 @@
         .btn-phone           { background-color: #1d4ed8; }  /* 6.70:1 */
         .btn-phone:hover     { background-color: #1e40af; }  /* 8.72:1 */
         .btn-phone:active    { background-color: #1e3a8a; }  /* 10.36:1 */
-        /* Inline SVG icons in the text colour (README §5.4): same contrast as the button text. */
+        /* Inline SVG icons in the text colour: same contrast as the button text. */
         .icon { width: 1.5em; height: 1.5em; margin-right: 10px; flex-shrink: 0;
                 fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
         .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
-        /* One size and one colour for all running text (README §5.4): intro, no-call note and hints
+        /* One size and one colour for all running text: intro, no-call note and hints
            1rem (16 CSS px) in #1f2937; the hints are set apart from the buttons by spacing only. */
         .note { font-size: 1rem; line-height: 1.5; color: #1f2937; margin: 4px 0 0; }  /* 14.68:1 */
         .hint { font-size: 1rem; line-height: 1.5; color: #1f2937; margin: 12px 0 0; }  /* 14.68:1 */
@@ -140,7 +135,7 @@
             <div class="reward-badge"><span aria-hidden="true">&#127942;</span> Finderlohn zugesichert</div>
             <p>Vielen Dank für Ihre Hilfe.<br>Bitte kontaktieren Sie den Eigentümer über einen der folgenden Wege:</p>
             <nav aria-label="Kontakt">
-                <a href="https://wa.me/41784809594?text=Hallo,%20ich%20habe%20Ihren%20Schl%C3%BCsselbund%20gefunden%20(Fund-ID:%20K1).%20Bitte%20melden%20Sie%20sich%20wegen%20der%20R%C3%BCckgabe." class="btn btn-whatsapp"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg>WhatsApp Nachricht</a>
+                <a href="https://wa.me/41784809594?text=Hallo,%20ich%20habe%20Ihren%20Schl%C3%BCsselbund%20gefunden%20(Fund-ID:%20K1).%20Bitte%20melden%20Sie%20sich%20wegen%20der%20R%C3%BCckgabe." class="btn btn-whatsapp"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg>WhatsApp-Nachricht</a>
                 <a href="mailto:lostandfound.countless678@passfwd.com?subject=Fundsache:%20Schl%C3%BCsselbund%20(Fund-ID:%20K1)&amp;body=Hallo,%20ich%20habe%20Ihren%20Schl%C3%BCsselbund%20gefunden%20(Fund-ID:%20K1).%20Bitte%20melden%20Sie%20sich%20wegen%20der%20R%C3%BCckgabe." class="btn btn-email"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>E-Mail senden</a>
                 <a href="tel:+41784809594" class="btn btn-phone"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Direkt anrufen</a>
             </nav>
@@ -255,7 +250,7 @@
         /**
          * Pick the first supported language from the browser's ordered preference list
          * (navigator.languages), e.g. ["gsw-CH", "de-CH", "en"] → "de".
-         * Compares the complete primary language subtag (README §5.2), so that a three-letter
+         * Compares the complete primary language subtag, so that a three-letter
          * code such as "frr" (North Frisian) or "gsw" (Swiss German) is not read as "fr" or "gs".
          * Falls back to navigator.language, then to English.
          * @returns {string} supported ISO 639-1 code
@@ -281,7 +276,7 @@
 
         setLanguage(detectLanguage());
 
-        // Show the language buttons only now: without JavaScript they would not react (README §5.2, F4).
+        // Show the language buttons only now: without JavaScript they would not react.
         var langNav = document.getElementById('lang-nav');
         if (langNav) langNav.hidden = false;
     </script>
